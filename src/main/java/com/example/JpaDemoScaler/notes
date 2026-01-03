@@ -1,0 +1,40 @@
+1.Driver and license --> one to one releationship
+2.User and UserProfile _--> oneToOne releationship
+3.School and classRoom ---> one to many relationship
+        in one to many 3rd extra column will create, if you simply write oneToMany then it will create 3rd table bcs you did not explain whose foregn key will go where
+        so to resolve we use mappedBy(taget refrence variable)
+        mappedBy use for BiDirection mapping what if uniDirection ?? we use @joinColumn which tells you want to join these 2 table, school
+        having one to many class room using foreign key which school_id.
+
+4. AUTHOR AND BOOK
+
+5. STUDENT AND COURSE
+
+6.ACTOR AND MOVIE
+
+
+conclude
+1. Uni Direction 1:1
+    @OneToOne
+
+2.Bi Direction ONE:ONE
+    @OneToOne
+    mappedBy()
+
+3. Uni Direction ONE:MANY
+    @OneToMany
+    @JoinColumn() why needed bcs it is uni direction if we use mappedBy then another table refrence should exist in the current, but it uni direction it will not
+
+4.Bi direction ONE:MANY
+    @OneToMany
+    @ManyToOne
+    mappedBy
+5. Uni direction Many : Many
+    @ManyToMany
+
+6. Bi direction MANY : MANY
+    @ManyToMany
+    mappedBy
+
+
+
